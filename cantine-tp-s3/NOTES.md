@@ -88,8 +88,8 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
+1. Les champs sont en texte libre afin que l'utilisateur insere librement les donnees saisies et c'est apres qu'on fait le controle des valeurs saisies. Les champs obtenus d'un formulaire est toujours de type String aussi donc cela permet d'eviter une castation pouvant induire des erreurs de donnees
+2. Cette regle doit etre applique dans la requete
 3. 
 
 ### Niveau 2
