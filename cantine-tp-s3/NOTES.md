@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | GARIELLE Sam | ETU4670 | gakemisa|
+| Étudiant B | RAKOTONIRINA Valisoa | ETU4739 | Valisoa49|
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/gakemisa/Tsara_sakafo
 
 ---
 
