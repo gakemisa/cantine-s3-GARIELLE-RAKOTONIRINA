@@ -13,7 +13,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 | 18 Dec 16:50|Gemini |Comment reussir a fusionner avec git pull efficacement | Il faut d'abord faire git pull --no-rebase integre bien les codes differents| Le push est bien faite et recu par mon binome| 28b85a3|
 | 2 | | | | | | |
 
 ## Bilan personnel
