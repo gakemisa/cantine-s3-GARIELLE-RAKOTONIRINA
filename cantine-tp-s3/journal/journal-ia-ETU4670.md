@@ -1,10 +1,6 @@
 # Journal IA : ETU4670
 
-> Copiez ce fichier dans `journal/` sous le nom `journal-ia-ETU<numéro>.md`.
-> L'IA est autorisée **à condition d'être déclarée ici**. Un usage non déclaré est sanctionné par une note négative.
-> Aucun usage d'IA ? Écrivez « Aucun usage d'IA » dans la section ci-dessous et gardez le fichier.
-
-- **Nom et prénom** : 
+- **Nom et prénom** : GARIELLE Sam
 - **Numéro d'étudiant** : ETU4670
 
 ## Usages de l'IA
@@ -13,7 +9,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 | 2026-12-21 16:01| ChatGPT | Comment faire si je veux affiher des erreurs  lors de la saisie, de couvert si s'est un chiffre a virgule ou a points dans FlightPHP 3 ? | **Gardee**. J'ai utilise seulement la methode avec `strpos($couverts, '.') !== false || strpos($couverts, ',') !== false`  | Essau dans le navigateur avec 5,4 : le message d'erreur s'affiche |  |
 | 2 | | | | | | |
 
 ## Bilan personnel

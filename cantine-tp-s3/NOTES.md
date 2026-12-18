@@ -7,7 +7,7 @@
 | Étudiant A | GARIELLE Sam | ETU4670 | gakemisa|
 | Étudiant B | RAKOTONIRINA Valisoa | ETU4739 | Valisoa49|
 
-Adresse du dépôt public : https://github.com/gakemisa/Tsara_sakafo
+Adresse du dépôt public : https://github.com/gakemisa/cantine-s3-GARIELLE-RAKOTONIRINA
 
 ---
 
