@@ -14,14 +14,14 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-|18 Dec 16:12 | Protections R2-R3-R4| |N1-15,N1-16 | GARIELLE Sam|
+|18 Dec 16:53 | Protections R2-R3-R4| 28b85a3|N1-15,N1-16 | GARIELLE Sam|
 | | | | | |
 | | | | | |
 
 ## Difficultés rencontrées
 
-(Un problème, la cause trouvée, la solution.)
+Assemblage de code par git avec les versions,test du code qu'apres beaucoup de code ecrite
 
 ## Apprentissages
 
-(Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+toujours tester apres un seul changement, git mieux maitrise
