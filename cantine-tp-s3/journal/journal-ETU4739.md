@@ -14,7 +14,7 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
+|18 Dec 16:12 | Protections R2-R3-R4| |N1-15,N1-16 | GARIELLE Sam|
 | | | | | |
 | | | | | |
 
