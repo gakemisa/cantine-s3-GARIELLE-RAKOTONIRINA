@@ -23,7 +23,7 @@ Flight::route('GET /', function () {
 });
 
 Flight::route('POST /reserver', function(){
-    $pdo = Database::connexion();
+   $pdo = Database::connexion();
 
     $data = Flight::request()->data->getData();
 
@@ -75,40 +75,7 @@ Flight::route('POST /reserver', function(){
         ]);
         return;
         }
-
-
-        $stmt = $pdo->prepare('INSERT INTO reservations (client, menu, couverts, date_debut, date_fin, date_jour) VALUES (:client, :menu, :couverts, :date_debut, :date_fin, :date_jour)');
-        $stmt->execute([
-            ':client' => $client,
-            ':menu' => $menu,
-            ':couverts' => $couverts,
-            ':date_debut' => $date_debut,
-            ':date_fin' => $date_fin,
-            ':date_jour' => $date_jour
-        ]);
-    
-        Flight::render('accueil', [
-            'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
-            'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
-            'message' => null,        // texte affiche en haut de page
-            'type' => 'succes',       // 'succes' ou 'erreur'
-            'saisie' => [],           // valeurs à remettre dans le formulaire
-            'dateJour' => '2026-03-02',
-        ]);
-    
-    }else{
-        
-        Flight::render('accueil', [
-            'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
-            'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
-            'message' => "Chaque saisie est obligatoire.",
-            'type' => 'erreur',
-            'saisie' => [],           // valeurs à remettre dans le formulaire
-            'dateJour' => '2026-03-02',
-        ]);
-        return;
-    }
-    $date_deb = DateTime::createFromFormat('!Y-m-d', $date_debut);
+            $date_deb = DateTime::createFromFormat('!Y-m-d', $date_debut);
     $valide_deb = $date_deb !== false && $date_deb->format('Y-m-d') === $date_debut;   // 2026-02-30 : faux
     
     $date_f = DateTime::createFromFormat('!Y-m-d', $date_fin);
@@ -197,7 +164,41 @@ Flight::route('POST /reserver', function(){
         'saisie' => [],           // valeurs à remettre dans le formulaire
         'dateJour' => '2026-03-02',
     ]);
-});
+
+
+        $stmt = $pdo->prepare('INSERT INTO reservations (client, menu, couverts, date_debut, date_fin, date_jour) VALUES (:client, :menu, :couverts, :date_debut, :date_fin, :date_jour)');
+        $stmt->execute([
+            ':client' => $client,
+            ':menu' => $menu,
+            ':couverts' => $couverts,
+            ':date_debut' => $date_debut,
+            ':date_fin' => $date_fin,
+            ':date_jour' => $date_jour
+        ]);
+    
+        Flight::render('accueil', [
+            'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+            'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+            'message' => null,        // texte affiche en haut de page
+            'type' => 'succes',       // 'succes' ou 'erreur'
+            'saisie' => [],           // valeurs à remettre dans le formulaire
+            'dateJour' => '2026-03-02',
+        ]);
+    
+    }else{
+        
+        Flight::render('accueil', [
+            'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+            'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+            'message' => "Chaque saisie est obligatoire.",
+            'type' => 'erreur',
+            'saisie' => [],           // valeurs à remettre dans le formulaire
+            'dateJour' => '2026-03-02',
+        ]);
+        return;
+    }
+
+    });
 
 
 Flight::start();
